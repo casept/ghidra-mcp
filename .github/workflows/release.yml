@@ -21,10 +21,10 @@ on:
       ghidra_path:
         description: 'Ghidra path for live regression self-hosted runner'
         required: false
-        default: 'F:\ghidra_12.1.2_PUBLIC'
+        default: 'F:\ghidra_12.2_PUBLIC'
 
 env:
-  GHIDRA_VERSION: 12.1.2
+  GHIDRA_VERSION: 12.2
   GHIDRA_DATE: 20260605
 
 # OSSF Scorecard Token-Permissions: default to read-only. The
@@ -54,10 +54,10 @@ jobs:
       with:
         fetch-depth: 0  # Fetch full history for proper tagging
 
-    - name: Set up JDK 21
+    - name: Set up JDK 25
       uses: actions/setup-java@c1e323688fd81a25caa38c78aa6df2d33d3e20d9  # v4
       with:
-        java-version: '21'
+        java-version: '25'
         distribution: 'temurin'
         cache: maven
 
@@ -257,7 +257,7 @@ jobs:
         | **MCP Tools** | ${MCP_TOOLS} |
         | **GUI Endpoints** | ${GUI_EPS} |
         | **Headless Endpoints** | ${HEADLESS_EPS} |
-        | **Java** | 21 LTS |
+        | **Java** | 25 LTS |
         | **Ghidra** | ${{ env.GHIDRA_VERSION }} |
 
         ## Installation
@@ -365,7 +365,7 @@ jobs:
         echo "- [Download ZIP](https://github.com/${{ github.repository }}/releases/download/${{ steps.version.outputs.TAG }}/GhidraMCP-${{ steps.version.outputs.VERSION }}.zip)" >> $GITHUB_STEP_SUMMARY
         echo "" >> $GITHUB_STEP_SUMMARY
         echo "### 📊 Build Info" >> $GITHUB_STEP_SUMMARY
-        echo "- **Java Version:** 21" >> $GITHUB_STEP_SUMMARY
+        echo "- **Java Version:** 25" >> $GITHUB_STEP_SUMMARY
         echo "- **Ghidra Version:** ${{ env.GHIDRA_VERSION }}" >> $GITHUB_STEP_SUMMARY
         echo "- **Build Time:** $(date -u +"%Y-%m-%d %H:%M:%S UTC")" >> $GITHUB_STEP_SUMMARY
         echo "- **Commit:** ${{ github.sha }}" >> $GITHUB_STEP_SUMMARY

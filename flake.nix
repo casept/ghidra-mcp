@@ -11,8 +11,8 @@
       let
         pkgs = import nixpkgs { inherit system; };
 
-        # Java toolchain for the Ghidra extension (Java 21 LTS, Ghidra 12.1).
-        jdk = pkgs.jdk21;
+        # Java toolchain for the Ghidra extension (Java 25 LTS, Ghidra 12.2).
+        jdk = pkgs.jdk25;
 
         # Python interpreter + runtime deps for bridge_mcp_ghidra.py.
         # The bridge itself only needs `mcp` and `requests`; the rest mirror

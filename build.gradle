@@ -56,7 +56,7 @@ if (ghidraDir) {
 // ---------------------------------------------------------------------------
 java {
     toolchain {
-        languageVersion = JavaLanguageVersion.of(21)
+        languageVersion = JavaLanguageVersion.of(25)
     }
 }
 
@@ -88,7 +88,7 @@ dependencies {
 }
 
 // Byte Buddy experimental mode required for Mockito to instrument sealed
-// classes under Java 21 — mirrors the maven-surefire argLine in pom.xml.
+// classes under Java 25 — mirrors the maven-surefire argLine in pom.xml.
 test {
     jvmArgs '-Dnet.bytebuddy.experimental=true'
 }

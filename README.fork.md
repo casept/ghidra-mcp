@@ -24,7 +24,7 @@ particular an extension's `ghidra_scripts/` subdir, which is
 ```sh
 # Set in the environment that launches Ghidra (not the Python bridge):
 export GHIDRA_MCP_ALLOW_SCRIPTS=1
-export GHIDRA_MCP_SCRIPTS_DIR="$HOME/.config/ghidra/ghidra_12.1.2_PUBLIC/Extensions/MyExt/ghidra_scripts"
+export GHIDRA_MCP_SCRIPTS_DIR="$HOME/.config/ghidra/ghidra_12.2_PUBLIC/Extensions/MyExt/ghidra_scripts"
 ./ghidraRun
 ```
 
