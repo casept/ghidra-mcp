@@ -19,7 +19,7 @@
         # requirements-test.txt so the test suite is runnable from the shell.
         pythonEnv = pkgs.python3.withPackages (ps: [
           # Runtime (requirements.txt)
-          ps.mcp
+          ps.mcp_1
           ps.requests
           # Tests (requirements-test.txt)
           ps.pytest
